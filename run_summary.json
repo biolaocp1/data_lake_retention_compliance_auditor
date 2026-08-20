@@ -1,0 +1,30 @@
+{
+  "assets": 12000,
+  "total_tb": 2712.684,
+  "status_counts": {
+    "UNKNOWN_POLICY": 32,
+    "COMPLIANT": 5876,
+    "KEPT_TOO_LONG": 6019,
+    "PURGE_TOO_EARLY_RISK": 33,
+    "HOLD_PROTECTED": 40
+  },
+  "status_tb": {
+    "UNKNOWN_POLICY": 8.061,
+    "COMPLIANT": 1330.541,
+    "KEPT_TOO_LONG": 1356.624,
+    "PURGE_TOO_EARLY_RISK": 8.546,
+    "HOLD_PROTECTED": 8.912
+  },
+  "delete_candidates_tb": 1334.887,
+  "auto_delete_actions": 0,
+  "petabyte_projection": {
+    "fixture_tb": 2712.68,
+    "target_pb": 5,
+    "scale_factor": 1.84,
+    "note": "bytes-only projection; real result must use actual inventory distribution"
+  },
+  "actual_data_lake_inventory_found": false,
+  "actual_policy_documents_found": false,
+  "evidence_mode": "controlled_petabyte_scale_retention_catalog_fixture",
+  "tests_passed": 23
+}
